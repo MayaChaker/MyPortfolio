@@ -119,10 +119,11 @@ a.shot:hover img { transform: translateY(-6px); }
 .phones .phone-frame { flex: 1 1 0; min-width: 0; max-width: 200px; }
 .phones .phone-frame:nth-child(2) { flex-grow: 1.18; max-width: 236px; }
 .phone-frame { display: block; overflow: hidden; border: 5px solid #0b0807; border-radius: 26px; background: #0b0807; box-shadow: 0 0 0 1px var(--line), 0 24px 48px -28px #000; }
-.shot .phone-frame img, .phone-frame img { width: 100%; aspect-ratio: 390 / 844; object-fit: cover; object-position: top; border-radius: 20px; }
+.shot .phone-frame img, .phone-frame img { width: 100%; aspect-ratio: 480 / 888; object-fit: cover; object-position: top; border-radius: 20px; }
 a.shot:hover .phone-frame img { transform: none; }
 .phone-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 32px; }
 .phone-gallery figure { margin: 0; }
+.phone-gallery + .gallery { margin-top: 72px; }
 .phone-gallery figcaption { margin-top: 14px; color: var(--taupe); font-size: 15px; }
 
 /* Experience */

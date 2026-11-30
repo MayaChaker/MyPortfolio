@@ -114,42 +114,38 @@ export default function CaseStudy() {
         )}
       </div>
 
-      {project.phoneScreens && (
+      {(project.phoneScreens || project.gallery.length > 0 || project.mobile) && (
         <section className="screens" aria-labelledby="screens-h">
           <div className="shell">
             <h2 id="screens-h">Screens</h2>
-            <div className="phone-gallery">
-              {project.phoneScreens.map((shot) => (
-                <figure key={shot.src}>
-                  <span className="phone-frame">
-                    <img src={shot.src} alt={shot.caption} loading="lazy" decoding="async" width="480" height="1039" />
-                  </span>
-                  <figcaption>{shot.caption}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {(project.gallery.length > 0 || project.mobile) && (
-        <section className="screens" aria-labelledby="screens-h">
-          <div className="shell">
-            <h2 id="screens-h">Screens</h2>
-            <div className="gallery">
-              {project.gallery.map((shot) => (
-                <figure key={shot.src}>
-                  <Shot src={shot.src} alt={shot.caption} sizes="(max-width: 860px) 100vw, 640px" />
-                  <figcaption>{shot.caption}</figcaption>
-                </figure>
-              ))}
-              {project.mobile && (
-                <figure className="phone">
-                  <img src={project.mobile.src} alt={project.mobile.caption} loading="lazy" decoding="async" width="390" height="844" />
-                  <figcaption>{project.mobile.caption}</figcaption>
-                </figure>
-              )}
-            </div>
+            {project.phoneScreens && (
+              <div className="phone-gallery">
+                {project.phoneScreens.map((shot) => (
+                  <figure key={shot.src}>
+                    <span className="phone-frame">
+                      <img src={shot.src} alt={shot.caption} loading="lazy" decoding="async" width="480" height="888" />
+                    </span>
+                    <figcaption>{shot.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
+            {(project.gallery.length > 0 || project.mobile) && (
+              <div className="gallery">
+                {project.gallery.map((shot) => (
+                  <figure key={shot.src}>
+                    <Shot src={shot.src} alt={shot.caption} sizes="(max-width: 860px) 100vw, 640px" />
+                    <figcaption>{shot.caption}</figcaption>
+                  </figure>
+                ))}
+                {project.mobile && (
+                  <figure className="phone">
+                    <img src={project.mobile.src} alt={project.mobile.caption} loading="lazy" decoding="async" width="390" height="844" />
+                    <figcaption>{project.mobile.caption}</figcaption>
+                  </figure>
+                )}
+              </div>
+            )}
           </div>
         </section>
       )}
