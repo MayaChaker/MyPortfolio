@@ -192,8 +192,9 @@ export const projects = [
     liveLink: "https://rami-lea.vercel.app/i/rami-lea/haddad-7x2k",
     repoLink: "https://github.com/MayaChaker/rami-lea-invite",
     stats: [
+      ["8", "invitation pages"],
       ["2", "languages"],
-      ["88", "tests"],
+      ["88", "automated tests"],
       ["0.9 s", "to load on 4G"],
     ],
     overview: [
